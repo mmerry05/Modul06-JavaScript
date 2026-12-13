@@ -1,0 +1,68 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+
+    width: 50%;
+    height: 800px;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto;
+    color: white;
+
+}
+
+.overlay-card {
+    background-color: var(--edge);
+
+    border-radius: 16px;
+    padding: 50px;
+}
+
+main img {
+    width: 560px;
+    height: 400px;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    align-items: center;
+    padding: 20px 0;
+}
+
+header img {
+    height: 24px;
+    width: 24px;
+}
+
+
+footer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+.footer-img {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 32px; /* Abstand zwischen Pfeil, 1/12 und Pfeil */
+}
+
+.footer-img img {
+    width: 24px;
+    height: 24px;
+}
